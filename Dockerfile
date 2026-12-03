@@ -14,7 +14,12 @@ ENV CONTAINER_USER="analyticalplatform" \
     CONTAINER_GID="1000"
 
 RUN <<EOF
-apk add --no-cache libcrypto3~3.5.9 libssl3~3.5.9
+apk add --no-cache \
+  busybox~1.37.0-r32 \
+  busybox-binsh~1.37.0-r32 \
+  ssl_client~1.37.0-r32 \
+  libcrypto3~3.5.10 \
+  libssl3~3.5.10
 adduser -D -u "${CONTAINER_UID}" -g "${CONTAINER_GID}" "${CONTAINER_USER}"
 EOF
 
