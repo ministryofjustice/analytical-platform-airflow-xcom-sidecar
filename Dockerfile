@@ -15,9 +15,9 @@ ENV CONTAINER_USER="analyticalplatform" \
 
 RUN <<EOF
 apk add --no-cache \
-  busybox~1.37.0-r32 \
-  busybox-binsh~1.37.0-r32 \
-  ssl_client~1.37.0-r32 \
+  busybox~1.37.0-r34 \
+  busybox-binsh~1.37.0-r34 \
+  ssl_client~1.37.0-r34 \
   libcrypto3~3.5.10 \
   libssl3~3.5.10
 adduser -D -u "${CONTAINER_UID}" -g "${CONTAINER_GID}" "${CONTAINER_USER}"
